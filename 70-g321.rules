@@ -1,0 +1,2 @@
+# Acceso del usuario de la sesion al receptor de los Logitech G321
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="046d", ATTRS{idProduct}=="0b39", TAG+="uaccess"
